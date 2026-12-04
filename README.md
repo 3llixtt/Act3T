@@ -19,3 +19,5 @@ Proyecto integrador - Licenciatura en Administracion Computacional, Tecmilenio N
 ## Pruebas
     pip install pytest
     pytest -v
+
+CI con Travis CI.
