@@ -8,6 +8,7 @@ Proyecto integrador de la Licenciatura en Administración Computacional, Univers
 
 ## Tabla de contenidos
 
+0. [Video de demostración](#video-de-demostración)
 1. [Resumen ejecutivo](#1-resumen-ejecutivo)
 2. [Requerimientos](#2-requerimientos)
 3. [Instalación](#3-instalación)
@@ -19,6 +20,10 @@ Proyecto integrador de la Licenciatura en Administración Computacional, Univers
 
 Documentación complementaria (wiki del repositorio en la carpeta `docs/`):
 [Arquitectura](docs/arquitectura.md) · [Manual del usuario final](docs/manual_usuario.md) · [Manual del administrador](docs/manual_administrador.md) · [Guía de contribución](CONTRIBUTING.md) · [Flujo de git](docs/flujo-git.md) · [Roadmap](docs/roadmap.md) · [Tablero en Zube](docs/zube.md) · [Guion del video de demostración](docs/guion_video.md)
+
+## Video de demostración
+
+[Ver el video de demostración en YouTube](https://youtu.be/SEFDLANkVYY)
 
 ## 1. Resumen ejecutivo
 
